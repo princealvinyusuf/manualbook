@@ -51,7 +51,7 @@ export const COLOR_FILTERS: ColorFilter[] = [
 
 const THEMES: ThemeChoice[] = ['system', 'light', 'dark']
 
-const THEME_COLORS = { light: '#0b614b', dark: '#0e1714' } as const
+const THEME_COLORS = { light: '#1864ab', dark: '#0b1220' } as const
 
 const READABLE_FONT_HREF =
   'https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap'

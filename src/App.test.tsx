@@ -52,6 +52,25 @@ describe('Karirhub manual portal', () => {
     expect(document.title).toBe('Portal Panduan Karirhub')
   })
 
+  it('speaks to every Karirhub user under the Karirhub mark', () => {
+    const { container } = render(<App />)
+
+    expect(
+      screen.getByText(/bagi pencari kerja, pemberi kerja, dan admin/),
+    ).toBeInTheDocument()
+    expect(screen.queryByText(/Karirhub Console bagi admin dinas/)).toBeNull()
+
+    const home = header().getByRole('link', {
+      name: 'Karirhub Portal Panduan, ke beranda',
+    })
+    expect(home).toHaveTextContent('Karirhub')
+    expect(home.querySelector('.brand-symbol svg')).toHaveAttribute(
+      'aria-hidden',
+      'true',
+    )
+    expect(container.querySelector('footer .brand-symbol svg')).not.toBeNull()
+  })
+
   it('opens the sign-in page from the header and returns home', async () => {
     const user = userEvent.setup()
     render(<App />)

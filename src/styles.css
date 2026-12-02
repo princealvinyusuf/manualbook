@@ -11,45 +11,48 @@
   --font-head: 'Manrope', 'Segoe UI', Arial, sans-serif;
   --font-article: Arial, 'Segoe UI', sans-serif;
 
-  --page: #f6f8f7;
+  --page: #f5f7fa;
   --surface: #ffffff;
-  --surface-alt: #fbfcfb;
-  --surface-field: #f8faf9;
-  --surface-gate: #f7faf8;
+  --surface-alt: #fafbfd;
+  --surface-field: #f7f9fc;
+  --surface-gate: #f6f8fb;
   --header-bg: rgba(255, 255, 255, 0.94);
   --card-glass: rgba(255, 255, 255, 0.94);
-  --fig-frame: #eef2f1;
+  --fig-frame: #eef2f6;
   --hero-border: transparent;
 
-  --ink: #17211d;
-  --ink-strong: #13231c;
-  --ink-article: #26312c;
-  --ink-toc: #28342f;
-  --ink-quote: #3f4d47;
-  --muted: #65716c;
-  --subtle: #68746f;
+  --ink: #161f2b;
+  --ink-strong: #111b28;
+  --ink-article: #25303e;
+  --ink-toc: #27313e;
+  --ink-quote: #3e4957;
+  --muted: #626d7a;
+  --subtle: #66717e;
 
-  --border: #dce4e0;
-  --soft-border: #e8eeeb;
-  --field-border: #cfd9d4;
-  --hover-border: #b9ccc4;
-  --img-border: #d9e1dd;
+  --border: #dae1e9;
+  --soft-border: #e6ebf1;
+  --field-border: #cbd5df;
+  --hover-border: #b4c3d4;
+  --img-border: #d7dfe8;
 
-  --accent-fill: #0d6a50;
-  --accent-fill-hover: #084e3b;
-  --accent-text: #0d6a50;
-  --accent-strong: #084e3b;
-  --accent-soft: #e5f3ee;
-  --accent-tint: #edf6f2;
-  --accent-hover: #eef5f2;
+  /* Karirhub blue. #339af0 is the brand colour of the Karirhub symbol; text and buttons
+     use the darker steps so they keep WCAG AA contrast. */
+  --accent-fill: #1971c2;
+  --accent-fill-hover: #1864ab;
+  --accent-text: #1864ab;
+  --accent-strong: #0f4c81;
+  --accent-soft: #e6f1fc;
+  --accent-tint: #edf5fd;
+  --accent-hover: #ecf3fb;
   --on-accent: #ffffff;
-  --lime: #c8ed66;
+  --brand: #339af0;
+  --highlight: #a5d8ff;
 
   --danger: #a72f36;
   --danger-border: #b83f45;
-  --focus: #0d6a50;
-  --shadow: rgba(23, 33, 29, 0.1);
-  --scrim: rgba(9, 22, 17, 0.48);
+  --focus: #1971c2;
+  --shadow: rgba(18, 28, 41, 0.1);
+  --scrim: rgba(8, 15, 28, 0.48);
 
   /* The ministry emblem is navy; on dark pages it sits on a white plate. */
   --logo-plate: transparent;
@@ -62,41 +65,41 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     color-scheme: dark;
-    --page: #0e1714;
-    --surface: #15211c;
-    --surface-alt: #111b17;
-    --surface-field: #1a2621;
-    --surface-gate: #0f1915;
-    --header-bg: rgba(14, 23, 20, 0.9);
-    --card-glass: rgba(21, 33, 28, 0.96);
-    --fig-frame: #1c2924;
+    --page: #0b1220;
+    --surface: #121b2a;
+    --surface-alt: #0f1724;
+    --surface-field: #172235;
+    --surface-gate: #0d1522;
+    --header-bg: rgba(11, 18, 32, 0.9);
+    --card-glass: rgba(18, 27, 42, 0.96);
+    --fig-frame: #192536;
     --hero-border: rgba(255, 255, 255, 0.08);
 
-    --ink: #e4ece8;
-    --ink-strong: #f2f6f4;
-    --ink-article: #d3ddd8;
-    --ink-toc: #dbe4df;
-    --ink-quote: #c5d1cb;
-    --muted: #a3b3ab;
-    --subtle: #9aaba3;
+    --ink: #e3e9f2;
+    --ink-strong: #f2f5fa;
+    --ink-article: #d1dae5;
+    --ink-toc: #d9e1eb;
+    --ink-quote: #c3cedb;
+    --muted: #a1afbf;
+    --subtle: #98a7b8;
 
-    --border: #263630;
-    --soft-border: #1e2b26;
-    --field-border: #34463e;
-    --hover-border: #45594f;
-    --img-border: #2a3a33;
+    --border: #243147;
+    --soft-border: #1b2639;
+    --field-border: #32425c;
+    --hover-border: #445676;
+    --img-border: #28354d;
 
-    --accent-fill: #0f7d5d;
-    --accent-fill-hover: #0b6a4f;
-    --accent-text: #74d6b1;
-    --accent-strong: #97e3c6;
-    --accent-soft: #163a2e;
-    --accent-tint: #15302a;
-    --accent-hover: #182f28;
+    --accent-fill: #1971c2;
+    --accent-fill-hover: #1864ab;
+    --accent-text: #74c0fc;
+    --accent-strong: #a5d8ff;
+    --accent-soft: #13304d;
+    --accent-tint: #122a44;
+    --accent-hover: #152c46;
 
     --danger: #ff9ba0;
     --danger-border: #e46a70;
-    --focus: #74d6b1;
+    --focus: #74c0fc;
     --shadow: rgba(0, 0, 0, 0.45);
     --scrim: rgba(0, 0, 0, 0.6);
     --logo-plate: #ffffff;
@@ -106,41 +109,41 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
-  --page: #0e1714;
-  --surface: #15211c;
-  --surface-alt: #111b17;
-  --surface-field: #1a2621;
-  --surface-gate: #0f1915;
-  --header-bg: rgba(14, 23, 20, 0.9);
-  --card-glass: rgba(21, 33, 28, 0.96);
-  --fig-frame: #1c2924;
+  --page: #0b1220;
+  --surface: #121b2a;
+  --surface-alt: #0f1724;
+  --surface-field: #172235;
+  --surface-gate: #0d1522;
+  --header-bg: rgba(11, 18, 32, 0.9);
+  --card-glass: rgba(18, 27, 42, 0.96);
+  --fig-frame: #192536;
   --hero-border: rgba(255, 255, 255, 0.08);
 
-  --ink: #e4ece8;
-  --ink-strong: #f2f6f4;
-  --ink-article: #d3ddd8;
-  --ink-toc: #dbe4df;
-  --ink-quote: #c5d1cb;
-  --muted: #a3b3ab;
-  --subtle: #9aaba3;
+  --ink: #e3e9f2;
+  --ink-strong: #f2f5fa;
+  --ink-article: #d1dae5;
+  --ink-toc: #d9e1eb;
+  --ink-quote: #c3cedb;
+  --muted: #a1afbf;
+  --subtle: #98a7b8;
 
-  --border: #263630;
-  --soft-border: #1e2b26;
-  --field-border: #34463e;
-  --hover-border: #45594f;
-  --img-border: #2a3a33;
+  --border: #243147;
+  --soft-border: #1b2639;
+  --field-border: #32425c;
+  --hover-border: #445676;
+  --img-border: #28354d;
 
-  --accent-fill: #0f7d5d;
-  --accent-fill-hover: #0b6a4f;
-  --accent-text: #74d6b1;
-  --accent-strong: #97e3c6;
-  --accent-soft: #163a2e;
-  --accent-tint: #15302a;
-  --accent-hover: #182f28;
+  --accent-fill: #1971c2;
+  --accent-fill-hover: #1864ab;
+  --accent-text: #74c0fc;
+  --accent-strong: #a5d8ff;
+  --accent-soft: #13304d;
+  --accent-tint: #122a44;
+  --accent-hover: #152c46;
 
   --danger: #ff9ba0;
   --danger-border: #e46a70;
-  --focus: #74d6b1;
+  --focus: #74c0fc;
   --shadow: rgba(0, 0, 0, 0.45);
   --scrim: rgba(0, 0, 0, 0.6);
   --logo-plate: #ffffff;
@@ -169,13 +172,13 @@ html[data-a11y-contrast] {
   --field-border: #000000;
   --hover-border: #000000;
   --img-border: #000000;
-  --accent-fill: #00513b;
-  --accent-fill-hover: #003d2c;
-  --accent-text: #00513b;
-  --accent-strong: #003d2c;
-  --accent-soft: #dcf2e8;
-  --accent-tint: #e8f6ef;
-  --accent-hover: #dcf2e8;
+  --accent-fill: #0b4a8b;
+  --accent-fill-hover: #083a6e;
+  --accent-text: #0b4a8b;
+  --accent-strong: #083a6e;
+  --accent-soft: #dcecfd;
+  --accent-tint: #e9f3fe;
+  --accent-hover: #dcecfd;
   --focus: #000000;
 }
 
@@ -201,13 +204,13 @@ html[data-a11y-contrast] {
     --field-border: #ffffff;
     --hover-border: #ffffff;
     --img-border: #ffffff;
-    --accent-fill: #007a58;
-    --accent-fill-hover: #006548;
-    --accent-text: #7dffd0;
-    --accent-strong: #a8ffe0;
-    --accent-soft: #002a1f;
-    --accent-tint: #001f17;
-    --accent-hover: #002a1f;
+    --accent-fill: #1864ab;
+    --accent-fill-hover: #0f4c81;
+    --accent-text: #8fd0ff;
+    --accent-strong: #b9e3ff;
+    --accent-soft: #001c38;
+    --accent-tint: #00142a;
+    --accent-hover: #001c38;
     --focus: #ffffff;
   }
 }
@@ -233,13 +236,13 @@ html[data-a11y-contrast][data-theme='dark'] {
   --field-border: #ffffff;
   --hover-border: #ffffff;
   --img-border: #ffffff;
-  --accent-fill: #007a58;
-  --accent-fill-hover: #006548;
-  --accent-text: #7dffd0;
-  --accent-strong: #a8ffe0;
-  --accent-soft: #002a1f;
-  --accent-tint: #001f17;
-  --accent-hover: #002a1f;
+  --accent-fill: #1864ab;
+  --accent-fill-hover: #0f4c81;
+  --accent-text: #8fd0ff;
+  --accent-strong: #b9e3ff;
+  --accent-soft: #001c38;
+  --accent-tint: #00142a;
+  --accent-hover: #001c38;
   --focus: #ffffff;
 }
 
@@ -376,7 +379,13 @@ main[tabindex='-1']:focus,
 .brand-lockup strong {
   font-family: var(--font-head);
   font-size: 1.16rem;
+  font-weight: 800;
   letter-spacing: -0.03em;
+}
+
+/* As in the Karirhub logo: "Karir" heavy, "hub" lighter. */
+.brand-lockup strong span {
+  font-weight: 500;
 }
 
 .brand-lockup small {
@@ -396,8 +405,8 @@ main[tabindex='-1']:focus,
   place-items: center;
   border-radius: 12px;
   color: #ffffff;
-  background: var(--accent-fill);
-  box-shadow: 0 7px 18px rgba(8, 78, 59, 0.2);
+  background: var(--brand);
+  box-shadow: 0 7px 18px rgba(25, 113, 194, 0.22);
 }
 
 /* ---------- Buttons ---------- */
@@ -426,7 +435,7 @@ main[tabindex='-1']:focus,
 .primary-button:hover {
   transform: translateY(-1px);
   background: var(--accent-fill-hover);
-  box-shadow: 0 9px 22px rgba(8, 78, 59, 0.18);
+  box-shadow: 0 9px 22px rgba(25, 113, 194, 0.2);
 }
 
 .primary-button svg {
@@ -520,8 +529,8 @@ main[tabindex='-1']:focus,
   justify-content: space-between;
   color: #ffffff;
   background:
-    linear-gradient(145deg, rgba(4, 55, 42, 0.98), rgba(13, 106, 80, 0.94)),
-    radial-gradient(circle at 20% 20%, #179877, transparent 45%);
+    linear-gradient(145deg, rgba(8, 40, 77, 0.98), rgba(24, 100, 171, 0.94)),
+    radial-gradient(circle at 20% 20%, #339af0, transparent 45%);
 }
 
 .gate-welcome::after {
@@ -543,8 +552,8 @@ main[tabindex='-1']:focus,
 }
 
 .brand-lockup-light .brand-symbol {
-  color: #084e3b;
-  background: var(--lime);
+  color: var(--brand);
+  background: #ffffff;
 }
 
 .brand-lockup-light small {
@@ -557,7 +566,7 @@ main[tabindex='-1']:focus,
 }
 
 .gate-copy .eyebrow {
-  color: var(--lime);
+  color: var(--highlight);
 }
 
 .gate-copy h1 {
@@ -592,7 +601,7 @@ main[tabindex='-1']:focus,
   width: 30px;
   height: 30px;
   flex: 0 0 auto;
-  color: var(--lime);
+  color: var(--highlight);
 }
 
 .gate-trust span {
@@ -613,7 +622,7 @@ main[tabindex='-1']:focus,
   padding: 92px 40px 40px;
   place-items: center;
   background:
-    radial-gradient(circle at 80% 15%, rgba(200, 237, 102, 0.15), transparent 30%),
+    radial-gradient(circle at 80% 15%, rgba(116, 192, 252, 0.15), transparent 30%),
     var(--surface-gate);
 }
 
@@ -745,7 +754,7 @@ main[tabindex='-1']:focus,
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: var(--lime);
+  background: var(--highlight);
 }
 
 .gate-orb-one {
@@ -1194,9 +1203,9 @@ main[tabindex='-1']:focus,
   border-radius: 24px;
   color: #ffffff;
   background:
-    radial-gradient(circle at 90% -20%, rgba(200, 237, 102, 0.23), transparent 42%),
-    linear-gradient(135deg, #064a38, #0d7155);
-  box-shadow: 0 20px 55px rgba(8, 78, 59, 0.16);
+    radial-gradient(circle at 90% -20%, rgba(116, 192, 252, 0.14), transparent 42%),
+    linear-gradient(135deg, #0a3561, #1864ab);
+  box-shadow: 0 20px 55px rgba(16, 70, 130, 0.18);
 }
 
 .document-hero::before {
@@ -1212,7 +1221,7 @@ main[tabindex='-1']:focus,
 }
 
 .document-hero .eyebrow {
-  color: var(--lime);
+  color: var(--highlight);
 }
 
 .document-hero h1 {
@@ -1321,7 +1330,7 @@ main[tabindex='-1']:focus,
   height: 5px;
   margin-bottom: 17px;
   border-radius: 4px;
-  background: var(--lime);
+  background: var(--brand);
   content: '';
 }
 
@@ -1634,9 +1643,9 @@ main[tabindex='-1']:focus,
   border-radius: 24px;
   color: #ffffff;
   background:
-    radial-gradient(circle at 90% -20%, rgba(200, 237, 102, 0.23), transparent 42%),
-    linear-gradient(135deg, #064a38, #0d7155);
-  box-shadow: 0 20px 55px rgba(8, 78, 59, 0.16);
+    radial-gradient(circle at 90% -20%, rgba(116, 192, 252, 0.14), transparent 42%),
+    linear-gradient(135deg, #0a3561, #1864ab);
+  box-shadow: 0 20px 55px rgba(16, 70, 130, 0.18);
 }
 
 .landing-hero::before {
@@ -1664,7 +1673,7 @@ main[tabindex='-1']:focus,
 
 .hero-org .eyebrow {
   margin: 0;
-  color: var(--lime);
+  color: var(--highlight);
   line-height: 1.4;
 }
 
@@ -1728,7 +1737,7 @@ main[tabindex='-1']:focus,
 
 .hero-meta svg {
   width: 15px;
-  color: var(--lime);
+  color: var(--highlight);
 }
 
 .guide-index {
@@ -3019,7 +3028,7 @@ main[tabindex='-1']:focus,
 }
 
 .fig-dialog::backdrop {
-  background: rgba(9, 22, 17, 0);
+  background: rgba(8, 15, 28,0);
   transition:
     background 200ms ease,
     overlay 200ms ease allow-discrete,
@@ -3027,12 +3036,12 @@ main[tabindex='-1']:focus,
 }
 
 .fig-dialog[open]::backdrop {
-  background: rgba(9, 22, 17, 0.62);
+  background: rgba(8, 15, 28,0.62);
 }
 
 @starting-style {
   .fig-dialog[open]::backdrop {
-    background: rgba(9, 22, 17, 0);
+    background: rgba(8, 15, 28,0);
   }
 }
 
@@ -3094,7 +3103,7 @@ main[tabindex='-1']:focus,
   border-radius: 50%;
   color: var(--on-accent);
   background: var(--accent-fill);
-  box-shadow: 0 10px 28px rgba(8, 78, 59, 0.32);
+  box-shadow: 0 10px 28px rgba(16, 70, 130, 0.32);
   cursor: pointer;
   transition:
     transform 160ms ease,
@@ -3343,18 +3352,18 @@ main[tabindex='-1']:focus,
   right: 0;
   left: 0;
   height: 44px;
-  border-top: 2px solid #9fca2c;
-  border-bottom: 2px solid #9fca2c;
-  background: rgba(200, 237, 102, 0.16);
+  border-top: 2px solid #339af0;
+  border-bottom: 2px solid #339af0;
+  background: rgba(51, 154, 240, 0.14);
   pointer-events: none;
   transform: translateY(-200px);
 }
 
 .is-speaking {
   border-radius: 6px;
-  outline: 3px solid #9fca2c;
+  outline: 3px solid #339af0;
   outline-offset: 4px;
-  background: rgba(200, 237, 102, 0.18);
+  background: rgba(51, 154, 240, 0.16);
 }
 
 /* ---------- Accessibility settings ---------- */
@@ -3879,7 +3888,7 @@ html[data-a11y-motion] *::after {
     --page: #ffffff !important;
     --surface: #ffffff !important;
     --surface-alt: #ffffff !important;
-    --fig-frame: #f4f6f5 !important;
+    --fig-frame: #f4f6f9 !important;
     --ink: #000000 !important;
     --ink-strong: #000000 !important;
     --ink-article: #111111 !important;
@@ -3889,10 +3898,10 @@ html[data-a11y-motion] *::after {
     --subtle: #444444 !important;
     --border: #bbbbbb !important;
     --soft-border: #dddddd !important;
-    --accent-text: #0d6a50 !important;
-    --accent-strong: #084e3b !important;
-    --accent-soft: #eef6f2 !important;
-    --accent-tint: #f1f7f4 !important;
+    --accent-text: #1864ab !important;
+    --accent-strong: #0f4c81 !important;
+    --accent-soft: #eef5fd !important;
+    --accent-tint: #f3f8fe !important;
     filter: none !important;
   }
 

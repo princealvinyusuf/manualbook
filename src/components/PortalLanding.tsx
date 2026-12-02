@@ -182,9 +182,9 @@ export function PortalLanding({
           </div>
           <h1 id="landing-title">Portal Panduan Karirhub</h1>
           <p className="landing-lead">
-            Panduan resmi penggunaan Karirhub Console bagi admin dinas tenaga
-            kerja. Panduan di halaman ini terbuka untuk umum. Handbook lengkap
-            dapat dibaca setelah masuk.
+            Panduan resmi penggunaan Karirhub bagi pencari kerja, pemberi kerja,
+            dan admin. Panduan di halaman ini terbuka untuk umum, sedangkan
+            handbook lengkap dapat dibaca setelah masuk.
           </p>
           <div className="hero-meta">
             <span>

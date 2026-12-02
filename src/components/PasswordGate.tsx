@@ -1,6 +1,5 @@
 import {
   ArrowLeft,
-  BookOpen,
   Eye,
   EyeOff,
   LockKeyhole,
@@ -8,6 +7,7 @@ import {
 } from 'lucide-react'
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { checkPortalPassword } from '../lib/access'
+import { KarirhubMark } from './KarirhubMark'
 
 type PasswordGateProps = {
   onUnlock: () => void
@@ -94,10 +94,12 @@ export function PasswordGate({ onUnlock, onBack }: PasswordGateProps) {
       <section className="gate-welcome" aria-labelledby="gate-heading">
         <div className="brand-lockup brand-lockup-light">
           <span className="brand-symbol" aria-hidden="true">
-            <BookOpen size={24} />
+            <KarirhubMark />
           </span>
           <span>
-            <strong>Karirhub</strong>
+            <strong>
+              Karir<span>hub</span>
+            </strong>
             <small>Kementerian Ketenagakerjaan RI</small>
           </span>
         </div>

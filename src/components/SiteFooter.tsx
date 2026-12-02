@@ -1,10 +1,10 @@
-import { BookOpen } from 'lucide-react'
+import { KarirhubMark } from './KarirhubMark'
 
 export function SiteFooter() {
   return (
     <footer className="document-footer">
       <div className="brand-symbol" aria-hidden="true">
-        <BookOpen />
+        <KarirhubMark />
       </div>
       <div className="document-footer-copy">
         <strong>Portal Panduan Karirhub</strong>

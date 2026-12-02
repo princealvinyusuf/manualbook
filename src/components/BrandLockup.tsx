@@ -1,5 +1,5 @@
-import { BookOpen } from 'lucide-react'
 import type { MouseEvent } from 'react'
+import { KarirhubMark } from './KarirhubMark'
 
 type BrandLockupProps = {
   onHome: () => void
@@ -23,10 +23,12 @@ export function BrandLockup({ onHome }: BrandLockupProps) {
       aria-label="Karirhub Portal Panduan, ke beranda"
     >
       <span className="brand-symbol" aria-hidden="true">
-        <BookOpen size={22} />
+        <KarirhubMark />
       </span>
       <span>
-        <strong>Karirhub</strong>
+        <strong>
+          Karir<span>hub</span>
+        </strong>
         <small>Portal Panduan</small>
       </span>
     </a>

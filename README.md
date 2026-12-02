@@ -1,8 +1,8 @@
 # Portal Panduan Karirhub
 
-Portal web responsif untuk membaca handbook dan manual operasional Karirhub Console.
-Halaman depan terbuka untuk umum dan berisi panduan publik bagi admin dinas tenaga
-kerja. Handbook lengkap dibuka lewat tombol **Masuk** di pojok kanan atas.
+Portal web responsif berisi panduan resmi penggunaan Karirhub bagi pencari kerja, pemberi
+kerja, dan admin. Halaman depan terbuka untuk umum dan berisi panduan publik, sedangkan
+handbook lengkap dibuka lewat tombol **Masuk** di pojok kanan atas.
 
 Alamat live: https://paskerid.kemnaker.go.id/manualbook/
 
