@@ -3,6 +3,24 @@
 Semua perubahan penting pada Portal Panduan Karirhub. Versi mengikuti
 [Semantic Versioning](https://semver.org/lang/id/), dan setiap rilis diberi tag `vX.Y.Z`.
 
+## [2.1.0] - 2026-12-03
+
+Tampilan portal kini mengikuti keluarga layanan hub Kemnaker, dan halaman depan menyapa semua
+pengguna Karirhub.
+**Setelah deploy:** tidak ada langkah tambahan. Browser yang menyimpan favicon lama mungkin perlu
+Ctrl+F5 sekali.
+
+### Changed
+
+- Favicon, ikon aplikasi, dan logo di header, halaman masuk, serta footer memakai simbol Karirhub
+  putih di ubin biru `#339AF0`. Wordmark ditulis "Karir" tebal dan "hub" lebih tipis, seperti
+  logo Karirhub.
+- Warna situs pindah dari hijau ke biru Karirhub di mode terang, gelap, kontras tinggi, dan cetak.
+  Teks dan tombol memakai biru yang lebih gelap agar kontrasnya tetap memenuhi WCAG 2.2 AA.
+- Redaksi pembuka halaman depan, deskripsi mesin pencari, dan pratinjau tautan kini ditujukan
+  bagi pencari kerja, pemberi kerja, dan admin.
+- Gambar pratinjau tautan dibuat ulang dengan warna dan redaksi baru.
+
 ## [2.0.0] - 2026-12-02
 
 Portal kini punya halaman depan publik. Panduan untuk admin dinas bisa dibaca tanpa kata
