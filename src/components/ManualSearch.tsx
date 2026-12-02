@@ -44,7 +44,13 @@ export function ManualSearch({
           value={query}
           onChange={(event) => onQueryChange(event.target.value)}
           onFocus={() => setFocused(true)}
-          placeholder="Cari topik, fitur, atau kendala..."
+          onKeyDown={(event) => {
+            if (event.key === 'Escape' && showResults) {
+              event.preventDefault()
+              setFocused(false)
+            }
+          }}
+          placeholder="Cari topik, fitur, atau kendala…"
           aria-label="Cari di dalam panduan"
           aria-expanded={showResults}
           aria-controls="search-results"
@@ -55,43 +61,48 @@ export function ManualSearch({
             aria-label="Hapus pencarian"
             type="button"
           >
-            <X />
+            <X aria-hidden="true" />
           </button>
         )}
         <kbd>Ctrl K</kbd>
       </div>
 
-      {showResults && (
-        <div className="search-results" id="search-results" role="listbox">
-          <div className="search-results-label">
-            {results.length > 0
-              ? `${results.length} hasil teratas`
-              : 'Tidak ada hasil'}
-          </div>
-          {results.map((result) => (
-            <button
-              key={result.id}
-              type="button"
-              role="option"
-              aria-selected="false"
-              onClick={() => {
-                onNavigate(result.id)
-                setFocused(false)
-                onQueryChange('')
-              }}
-            >
-              <strong>{result.title}</strong>
-              <span>{result.snippet}</span>
-            </button>
-          ))}
-          {results.length === 0 && (
-            <p className="empty-search">
-              Coba gunakan istilah lain seperti “verifikasi”, “lowongan”, atau
-              “profil”.
-            </p>
-          )}
+      <div
+        className="search-results"
+        id="search-results"
+        role="listbox"
+        aria-label="Hasil pencarian"
+        data-state={showResults ? 'open' : 'closed'}
+        inert={!showResults}
+      >
+        <div className="search-results-label">
+          {results.length > 0
+            ? `${results.length} Hasil Teratas`
+            : 'Tidak Ada Hasil'}
         </div>
-      )}
+        {results.map((result) => (
+          <button
+            key={result.id}
+            type="button"
+            role="option"
+            aria-selected="false"
+            onClick={() => {
+              onNavigate(result.id)
+              setFocused(false)
+              onQueryChange('')
+            }}
+          >
+            <strong>{result.title}</strong>
+            <span>{result.snippet}</span>
+          </button>
+        ))}
+        {results.length === 0 && (
+          <p className="empty-search">
+            Coba gunakan istilah lain seperti “verifikasi”, “lowongan”, atau
+            “profil”.
+          </p>
+        )}
+      </div>
     </div>
   )
 }
