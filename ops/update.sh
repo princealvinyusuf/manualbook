@@ -9,7 +9,8 @@
 # What a run does:
 #   1. Moves the build folder (a git checkout outside the site folder) to origin/main.
 #   2. Runs npm ci and npm run check (lint, tests, build). If anything fails, the site
-#      folder is never touched.
+#      folder is never touched. If the site already serves this exact build, the run stops
+#      here, so backups only ever hold the state before a real change.
 #   3. Backs up the site files that are about to be overwritten, keeping the newest few.
 #   4. Copies the build in. index.html goes last, in a single rename, so a visitor never
 #      gets a page that points at files that are not there yet.
@@ -141,6 +142,17 @@ deploy() {
   while IFS= read -r ref; do
     [ -f "$dist/$ref" ] || fail "dist/index.html menunjuk $ref, tetapi berkasnya tidak ada."
   done < <(grep -oE '(src|href)="\./[^"?#]+' "$dist/index.html" | sed -E 's/^(src|href)="\.\///')
+
+  # A run on an unchanged main must not add a backup: three of those would push out the only
+  # copy of the previous version, and pulihkan would bring back what is already live.
+  if [ -z "$(diff_tree "$dist" "$site_dir")" ]; then
+    log_line "lewati" "v$version" "$short" "situs sudah sama"
+    phase='selesai'
+    say ''
+    say "Situs sudah sama persis dengan main ($short, versi $version)."
+    say 'Tidak ada yang dipasang, dan cadangan tidak diubah.'
+    return 0
+  fi
 
   step 3/5 "Menyimpan cadangan berkas situs (${keep} terakhir)"
   mkdir -p "$backup_dir"

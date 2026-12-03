@@ -86,7 +86,9 @@ perintah di folder situs:
 1. Folder build `~/manualbook-build`, yaitu clone repositori ini di luar folder situs,
    dipindah ke `origin/main`.
 2. `npm ci` dan `npm run check` (lint, tes, build) dijalankan. Bila ada yang gagal, situs
-   live tidak disentuh.
+   live tidak disentuh. Bila situs sudah sama persis dengan hasil build, `update.sh` berhenti
+   di sini tanpa membuat cadangan, sehingga cadangan selalu berisi versi sebelum perubahan
+   terakhir.
 3. Berkas situs yang akan ditimpa disimpan sebagai cadangan di `~/manualbook-backup`. Hanya
    tiga cadangan terakhir yang disimpan.
 4. Hasil build disalin ke folder situs. `index.html` diganti paling akhir, sehingga
