@@ -3,6 +3,19 @@
 Semua perubahan penting pada Portal Panduan Karirhub. Versi mengikuti
 [Semantic Versioning](https://semver.org/lang/id/), dan setiap rilis diberi tag `vX.Y.Z`.
 
+## [2.1.2] - 2026-12-03
+
+`./update.sh` tidak lagi memasang ulang versi yang sudah terpasang. Tampilan situs tidak berubah.
+**Setelah deploy:** tidak ada langkah tambahan. Jalankan `./update.sh` seperti biasa; skrip
+memperbarui dirinya sendiri.
+
+### Changed
+
+- Bila isi situs sudah sama persis dengan hasil build `main`, `./update.sh` berhenti tanpa
+  membuat cadangan atau menyalin ulang, lalu mencatatnya di `riwayat.log`. Cadangan pun hanya
+  berisi keadaan sebelum perubahan yang benar-benar terjadi, sehingga `./update.sh pulihkan`
+  selalu kembali ke versi sebelumnya.
+
 ## [2.1.1] - 2026-12-03
 
 Memperbarui situs di VPS kini cukup dengan `./update.sh` di folder situs. Tampilan situs tidak
