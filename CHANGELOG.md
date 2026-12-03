@@ -3,6 +3,25 @@
 Semua perubahan penting pada Portal Panduan Karirhub. Versi mengikuti
 [Semantic Versioning](https://semver.org/lang/id/), dan setiap rilis diberi tag `vX.Y.Z`.
 
+## [2.1.1] - 2026-12-03
+
+Memperbarui situs di VPS kini cukup dengan `./update.sh` di folder situs. Tampilan situs tidak
+berubah.
+**Setelah deploy:** pasang `update.sh` sekali di folder situs (lihat README, bagian
+Deployment). Deploy versi ini sendiri sudah memakai skrip tersebut.
+
+### Added
+
+- `ops/update.sh` dan pemanggilnya, `ops/update.sh.example`. `./update.sh` mengambil `main`
+  terbaru, menjalankan `npm ci` dan `npm run check`, menyimpan tiga cadangan terakhir, menyalin
+  hasil build dengan `index.html` paling akhir, lalu mencocokkan dan mencatat hasilnya.
+  `./update.sh pulihkan` mengembalikan situs ke cadangan terakhir.
+- Tes untuk kedua skrip, serta `.gitattributes` yang menjaga akhir baris skrip shell tetap LF.
+
+### Changed
+
+- Bagian Deployment di README menjelaskan `update.sh`.
+
 ## [2.1.0] - 2026-12-03
 
 Tampilan portal kini mengikuti keluarga layanan hub Kemnaker, dan halaman depan menyapa semua
