@@ -1,0 +1,4 @@
+# Shell scripts run on the Linux server, so they keep LF line endings even when the
+# repository is checked out on Windows.
+*.sh         text eol=lf
+*.sh.example text eol=lf

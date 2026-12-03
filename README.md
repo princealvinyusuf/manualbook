@@ -74,6 +74,58 @@ ulang.
 
 ## Deployment
 
+Situs live adalah hasil build statis (isi folder `dist`). Di VPS, pembaruannya cukup satu
+perintah di folder situs:
+
+```bash
+./update.sh
+```
+
+`update.sh` selalu memasang `main` terbaru dari GitHub:
+
+1. Folder build `~/manualbook-build`, yaitu clone repositori ini di luar folder situs,
+   dipindah ke `origin/main`.
+2. `npm ci` dan `npm run check` (lint, tes, build) dijalankan. Bila ada yang gagal, situs
+   live tidak disentuh.
+3. Berkas situs yang akan ditimpa disimpan sebagai cadangan di `~/manualbook-backup`. Hanya
+   tiga cadangan terakhir yang disimpan.
+4. Hasil build disalin ke folder situs. `index.html` diganti paling akhir, sehingga
+   pengunjung tidak pernah mendapat halaman yang menunjuk berkas yang belum tersalin.
+5. Isi folder situs dicocokkan dengan hasil build, lalu dicatat di
+   `~/manualbook-backup/riwayat.log`.
+
+Bila versi baru bermasalah, kembalikan situs ke cadangan terakhir:
+
+```bash
+./update.sh pulihkan
+```
+
+Perbaiki `main` sebelum menjalankan `./update.sh` lagi, karena perintah itu selalu memasang
+`main` terbaru.
+
+### Memasang update.sh
+
+Cukup sekali per server. Buat folder build bila belum ada:
+
+```bash
+git clone https://github.com/princealvinyusuf/manualbook.git ~/manualbook-build
+```
+
+Bila folder build sudah ada, ambil `main` terbaru dulu dengan
+`git fetch origin && git checkout --detach origin/main` di folder itu. Lalu, dari folder
+situs, salin pemanggilnya:
+
+```bash
+cp ~/manualbook-build/ops/update.sh.example update.sh && chmod +x update.sh
+```
+
+`update.sh` di folder situs hanya meneruskan perintah ke `ops/update.sh` di folder build,
+sehingga perubahan langkah ikut terbawa setiap kali `main` berubah. Lokasi folder build,
+folder cadangan, dan jumlah cadangan bisa diganti lewat `MANUALBOOK_BUILD_DIR`,
+`MANUALBOOK_BACKUP_DIR`, dan `MANUALBOOK_KEEP`.
+
+### Tanpa update.sh
+
 Jalankan `npm run build`, lalu unggah **isi folder `dist`** ke direktori `/manualbook/`
 pada server. Jangan unggah `index.html` dari root proyek karena file tersebut hanya
 digunakan oleh development server dan masih mengarah ke `/src/main.tsx`.

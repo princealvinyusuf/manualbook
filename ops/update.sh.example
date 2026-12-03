@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# update.sh for the Portal Panduan Karirhub site folder on the VPS.
+#
+# Install once (see README, Deployment), from the site folder:
+#   cp ~/manualbook-build/ops/update.sh.example update.sh && chmod +x update.sh
+#
+# From then on:
+#   ./update.sh            install the latest main
+#   ./update.sh pulihkan   put the site back to the most recent backup
+#
+# This file stays short on purpose. The steps live in ops/update.sh in the build folder,
+# so they are updated together with main.
+set -euo pipefail
+
+site_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+build_dir="${MANUALBOOK_BUILD_DIR:-$HOME/manualbook-build}"
+
+if [ ! -e "$build_dir/.git" ]; then
+  echo "Folder build $build_dir belum ada. Buat dulu dengan:" >&2
+  echo "  git clone https://github.com/princealvinyusuf/manualbook.git $build_dir" >&2
+  exit 1
+fi
+if [ ! -f "$build_dir/ops/update.sh" ]; then
+  echo "Folder build belum memuat ops/update.sh. Ambil main terbaru dulu:" >&2
+  echo "  cd $build_dir && git fetch origin && git checkout --detach origin/main" >&2
+  exit 1
+fi
+
+exec bash "$build_dir/ops/update.sh" "$site_dir" "$@"
