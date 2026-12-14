@@ -1,8 +1,8 @@
 {
   "title": "Panduan Penggunaan dan Operasional Karirhub",
   "subtitle": "Handbook Admin Karirhub Console dan Manualbook Pengguna Karirhub",
-  "version": "1.1",
-  "updatedAt": "6 November 2026",
+  "version": "1.2",
+  "updatedAt": "14 Desember 2026",
   "headings": [
     {
       "id": "panduan-penggunaan-dan-operasional-karirhub",
@@ -240,13 +240,13 @@
       "level": 2
     },
     {
-      "id": "23-cara-memeriksa-dan-menindaklanjuti-laporan-lowongan",
-      "text": "23. CARA MEMERIKSA DAN MENINDAKLANJUTI LAPORAN LOWONGAN",
+      "id": "24-cara-memeriksa-dan-menindaklanjuti-laporan-lowongan",
+      "text": "24. CARA MEMERIKSA DAN MENINDAKLANJUTI LAPORAN LOWONGAN",
       "level": 2
     },
     {
-      "id": "24-cara-memantau-dan-mengekspor-data-laporan-lowongan",
-      "text": "24. CARA MEMANTAU DAN MENGEKSPOR DATA LAPORAN LOWONGAN",
+      "id": "25-cara-memantau-dan-mengekspor-data-laporan-lowongan",
+      "text": "25. CARA MEMANTAU DAN MENGEKSPOR DATA LAPORAN LOWONGAN",
       "level": 2
     },
     {
@@ -290,33 +290,33 @@
       "level": 2
     },
     {
-      "id": "4-cara-mendaftar-sebagai-gig-worker-dan-mengajukan-verifikasi-profil",
-      "text": "4. CARA MENDAFTAR SEBAGAI GIG WORKER DAN MENGAJUKAN VERIFIKASI PROFIL",
+      "id": "6-cara-mendaftar-sebagai-gig-worker-dan-mengajukan-verifikasi-profil",
+      "text": "6. CARA MENDAFTAR SEBAGAI GIG WORKER DAN MENGAJUKAN VERIFIKASI PROFIL",
       "level": 2
     },
     {
-      "id": "5-cara-mencari-dan-melamar-lowongan-proyek-gig-worker-2",
-      "text": "5. CARA MENCARI DAN MELAMAR LOWONGAN PROYEK GIG WORKER",
+      "id": "7-cara-mencari-dan-melamar-lowongan-proyek-gig-worker",
+      "text": "7. CARA MENCARI DAN MELAMAR LOWONGAN PROYEK GIG WORKER",
       "level": 2
     },
     {
-      "id": "6-cara-mengakses-portal-karier-cdc-perguruan-tinggi",
-      "text": "6. CARA MENGAKSES PORTAL KARIER CDC PERGURUAN TINGGI",
+      "id": "8-cara-mengakses-portal-karier-cdc-perguruan-tinggi",
+      "text": "8. CARA MENGAKSES PORTAL KARIER CDC PERGURUAN TINGGI",
       "level": 2
     },
     {
-      "id": "7-cara-mencari-dan-melamar-lowongan-melalui-portal-karier-cdc",
-      "text": "7. CARA MENCARI DAN MELAMAR LOWONGAN MELALUI PORTAL KARIER CDC",
+      "id": "9-cara-mencari-dan-melamar-lowongan-melalui-portal-karier-cdc",
+      "text": "9. CARA MENCARI DAN MELAMAR LOWONGAN MELALUI PORTAL KARIER CDC",
       "level": 2
     },
     {
-      "id": "8-cara-memesan-layanan-konseling-karier-cdc",
-      "text": "8. CARA MEMESAN LAYANAN KONSELING KARIER CDC",
+      "id": "10-cara-memesan-layanan-konseling-karier-cdc",
+      "text": "10. CARA MEMESAN LAYANAN KONSELING KARIER CDC",
       "level": 2
     },
     {
-      "id": "9-cara-melaporkan-lowongan-pekerjaan",
-      "text": "9. CARA MELAPORKAN LOWONGAN PEKERJAAN",
+      "id": "11-cara-melaporkan-lowongan-pekerjaan",
+      "text": "11. CARA MELAPORKAN LOWONGAN PEKERJAAN",
       "level": 2
     },
     {
@@ -360,13 +360,13 @@
       "level": 2
     },
     {
-      "id": "9-cara-membuat-dan-mengajukan-lowongan-proyek-gig-worker",
-      "text": "9. CARA MEMBUAT DAN MENGAJUKAN LOWONGAN PROYEK GIG WORKER",
+      "id": "8-cara-membuat-dan-mengajukan-lowongan-proyek-gig-worker",
+      "text": "8. CARA MEMBUAT DAN MENGAJUKAN LOWONGAN PROYEK GIG WORKER",
       "level": 2
     },
     {
-      "id": "10-cara-meninjau-dan-memproses-pelamar-gig-worker",
-      "text": "10. CARA MENINJAU DAN MEMPROSES PELAMAR GIG WORKER",
+      "id": "9-cara-meninjau-dan-memproses-pelamar-gig-worker",
+      "text": "9. CARA MENINJAU DAN MEMPROSES PELAMAR GIG WORKER",
       "level": 2
     },
     {
